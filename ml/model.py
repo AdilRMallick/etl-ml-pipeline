@@ -47,7 +47,8 @@ def train(X: list[list[float]], y: list[int], epochs: int = 5):
         ])
         model.compile(optimizer="adam", loss="binary_crossentropy",
                       metrics=["accuracy"])
-        history = model.fit(X, y, epochs=epochs, verbose=0)
+        import numpy as np
+        history = model.fit(np.array(X), np.array(y), epochs=epochs, verbose=0)
         acc = float(history.history["accuracy"][-1])
         return model, {"backend": "tensorflow", "train_accuracy": round(acc, 4)}
 
