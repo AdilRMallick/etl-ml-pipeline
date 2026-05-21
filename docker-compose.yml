@@ -1,0 +1,7 @@
+services:
+  pipeline:
+    build: .
+    image: etl-ml-pipeline:latest
+    volumes:
+      - ./data:/app/data
+    command: ["--input", "data/sample_records.json", "--epochs", "5", "--verbose"]

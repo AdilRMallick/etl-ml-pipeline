@@ -1,0 +1,6 @@
+# Core pipeline has no hard third-party deps (runs with the baseline model).
+# TensorFlow is the primary ML backend used in the project.
+tensorflow>=2.15 ; python_version < "3.13"
+
+# Dev / test
+pytest>=8.0

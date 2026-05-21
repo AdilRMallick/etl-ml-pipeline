@@ -1,0 +1,14 @@
+[
+  {"id": "r1",  "feature_a": 1.2,    "feature_b": 3.4, "category": "alpha", "label": 0},
+  {"id": "r2",  "feature_a": 2.1,    "feature_b": 1.0, "category": "beta",  "label": 1},
+  {"id": "r3",  "feature_a": 0.5,    "feature_b": 4.2, "category": "alpha", "label": 0},
+  {"id": "r4",  "feature_a": 3.3,    "feature_b": 0.8, "category": "gamma", "label": 1},
+  {"id": "r5",  "feature_a": 2.8,    "feature_b": 1.5, "category": "beta",  "label": 1},
+  {"id": "r6",  "feature_a": 0.9,    "feature_b": 3.9, "category": "alpha", "label": 0},
+  {"id": "r7",  "feature_a": 3.1,    "feature_b": 0.6, "category": "gamma", "label": 1},
+  {"id": "r8",  "feature_a": 1.0,    "feature_b": 4.5, "category": "alpha", "label": 0},
+  {"id": "r9",  "feature_a": "oops", "feature_b": 2.0, "category": "beta",  "label": 1},
+  {"id": "r10",                      "feature_b": 2.2, "category": "gamma", "label": 1},
+  {"id": "r11", "feature_a": 2.5,    "feature_b": 1.1, "category": "beta",  "label": 1},
+  {"id": "r12", "feature_a": 0.7,    "feature_b": 4.0, "category": "alpha", "label": 0}
+]
